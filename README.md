@@ -41,105 +41,74 @@ I'm always curious about emerging technologies, eager to learn new things, and e
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
+\<!-- ==================== FEATURED PROJECTS ==================== -->
+
 ## Featured Projects
 
-<div align="center">
+\<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
-<h3>Inventory Guard</h3>
+\<h3>\<a href="[https://github.com/bodhisatwazer00ne/Inventory_Guard](https://github.com/bodhisatwazer00ne/Inventory_Guard)">Inventory Guard\</a>\</h3>
 
-A high-performance inventory and credit management system built for small and medium-sized retail businesses. Combines digital billing, real-time stock tracking, customer credit ledgers, and business analytics in one platform.
+A real-time inventory and credit management platform for retail businesses, featuring digital billing, stock tracking, customer credit ledgers, and synchronized data across devices.
 
-<a href="https://github.com/bodhisatwazer00ne/Inventory_Guard">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Inventory Guard"/>
-</a>
+`React 18` • `Vite` • `Tailwind CSS` • `Firebase Firestore` • `Firebase Auth` • `ABAC` • `Motion`
 
-</td>
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
-<h3>WAA-100</h3>
+\<h3>\<a href="[https://github.com/bodhisatwazer00ne/WAA-100](https://github.com/bodhisatwazer00ne/WAA-100)">WAA-100\</a>\</h3>
 
-A full-stack academic attendance management system with dedicated role-based dashboards for HODs, teachers, and students. Simplifies attendance tracking, academic analytics, defaulter management, and reporting.
+A full-stack academic attendance management system with role-based dashboards for HODs, teachers, and students. Features attendance tracking, academic analytics, automated reports, scheduled tasks, and email notifications.
 
-<a href="https://github.com/bodhisatwazer00ne/WAA-100">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View WAA-100"/>
-</a>
+`React` • `TypeScript` • `Node.js` • `Express` • `PostgreSQL` • `Prisma` • `JWT` • `Recharts` • `PDFKit` • `Mailgun`
 
-</td>
-</tr>
+\</td> \</tr>
 
-<tr>
-<td width="50%" valign="top">
+\<tr>
+\<td width="50%" valign="top">
 
-<h3>OurStudio</h3>
+\<h3>\<a href="[https://github.com/bodhisatwazer00ne/ourstudio](https://github.com/bodhisatwazer00ne/ourstudio)">OurStudio\</a>\</h3>
 
-A collaborative, version-controlled cloud Digital Audio Workstation (DAW) designed for remote music producers, vocalists, and audio engineers. Combines multi-track audio production with Git-like branching, commits, merge requests, and role-based collaboration.
+A collaborative, version-controlled cloud Digital Audio Workstation (DAW) for music producers, vocalists, and audio engineers. Combines multi-track audio production with Git-like project versioning and collaborative workflows.
 
-**Tech:** React, TypeScript, Tailwind CSS, Firebase, Web Audio API
+`React 19` • `TypeScript` • `Tailwind CSS 4` • `Web Audio API` • `Firebase Firestore` • `Vite` • `lamejs`
 
-<a href="https://github.com/bodhisatwazer00ne/ourstudio">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View OurStudio"/>
-</a>
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-<td width="50%" valign="top">
+\<h3>\<a href="[https://github.com/bodhisatwazer00ne/playa](https://github.com/bodhisatwazer00ne/playa)">Project Playa\</a>\</h3>
 
-<h3>Project Playa</h3>
+A cloud-native music and video streaming application that transforms Google Drive into a personal media library, with cloud-synced collections, personalized media organization, and seamless playback.
 
-A cloud-native music and video streaming application that transforms Google Drive into a personal media streaming library. Provides seamless access to music and videos with cloud-synced collections and personalized media organization.
+`React 19` • `TypeScript` • `Tailwind CSS 4` • `Node.js` • `Express` • `Google Drive API` • `Firebase` • `Motion`
 
-**Tech:** React Native, Expo, Firebase
+\</td> \</tr>
 
-<a href="https://github.com/bodhisatwazer00ne/playa">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project Playa"/>
-</a>
+\<tr> \<td width="50%" valign="top">
 
-</td>
-</tr>
+\<h3>\<a href="[https://github.com/bodhisatwazer00ne/techtitans](https://github.com/bodhisatwazer00ne/techtitans)">Life RPG\</a>\</h3>
 
-<tr>
-<td colspan="2" align="center">
+A gamified productivity and personal development platform that transforms everyday tasks into RPG progression through character growth, achievements, streaks, inventory, and stat-based battles.
 
-<h3>Life RPG</h3>
+`React` • `TypeScript` • `Vite` • `Tailwind CSS` • `Node.js` • `Express` • `Firebase Auth` • `Firestore` • `Render`
 
-A project gamifying productivity by turning everyday tasks into RPG-style progression through character growth, achievements, streaks, inventory, and stat-based battles.
+\</td>
+\<td width="50%" valign="top">
 
-<a href="https://github.com/bodhisatwazer00ne/techtitans">
-<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View TechTitans"/>
-</a>
+\<h3>\<a href="[https://github.com/bodhisatwazer00ne/PAL-Progressive-Assisted-Learning-Assistant-](https://github.com/bodhisatwazer00ne/PAL-Progressive-Assisted-Learning-Assistant-)">PAL – Progressive Assisted Learning\</a>\</h3>
 
-</td>
-</tr>
-</table>
+An AI-powered adaptive learning platform that personalizes education through dynamically generated questions, concept mastery tracking, mistake analysis, performance analytics, and personalized study plans.
 
-</div>
+`React 18` • `TypeScript` • `Node.js` • `Express` • `PostgreSQL` • `Prisma` • `Gemini API` • `Tailwind CSS` • `Recharts`
 
----
+\</td>
+\</tr>
+\</table>
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
+\</div>
 
-## GitHub Statistics
 
-<div align="center">
-
-<a href="https://github.com/bodhisatwazer00ne">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=bodhisatwazer00ne&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-</a>
-
-<a href="https://github.com/bodhisatwazer00ne">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bodhisatwazer00ne&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=bodhisatwazer00ne&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
 
 <!-- ==================== CONNECT ==================== -->
 
