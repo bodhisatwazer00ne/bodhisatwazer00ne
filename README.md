@@ -54,12 +54,9 @@ A real-time inventory and credit management platform for retail businesses, feat
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-
+<p>
+<code>React</code> · <code>Vite</code> · <code>Firebase</code> · <code>Tailwind CSS</code>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -70,12 +67,9 @@ A full-stack academic attendance management system with role-based dashboards, a
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-
+<p>
+<code>React</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>PostgreSQL</code>
+</p>
 
 </td>
 </tr>
@@ -89,12 +83,9 @@ A collaborative, version-controlled cloud Digital Audio Workstation (DAW) combin
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Web Audio API](https://img.shields.io/badge/Web_Audio_API-8A2BE2?style=flat-square)
-
-
+<p>
+<code>React</code> · <code>TypeScript</code> · <code>Firebase</code> · <code>Web Audio API</code>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -105,12 +96,9 @@ A cloud-native music and video streaming application that transforms Google Driv
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Google Drive](https://img.shields.io/badge/Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white)
-
-
+<p>
+<code>React</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>Google Drive API</code>
+</p>
 
 </td>
 </tr>
@@ -124,12 +112,9 @@ A gamified productivity platform that transforms everyday tasks into RPG progres
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-
+<p>
+<code>React</code> · <code>TypeScript</code> · <code>Node.js</code> · <code>Firebase</code>
+</p>
 
 </td>
 <td width="50%" valign="top">
@@ -139,12 +124,10 @@ A gamified productivity platform that transforms everyday tasks into RPG progres
 An AI-powered adaptive learning platform featuring personalized questions, concept mastery tracking, mistake analysis, and intelligent study plans.
 
 **Tech Stack**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-
+<p>
+<code>React</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Gemini API</code>
+</p>
 
 </td>
 </tr>
@@ -180,6 +163,6 @@ I'm always open to connecting with fellow developers, exchanging ideas, collabor
 
 **Thanks for visiting my profile!**
 
-*Bringing Imagination to Life,Bit by Bit*
+*Bringing Imagination to Life, Bit by Bit*
 
 </div>
