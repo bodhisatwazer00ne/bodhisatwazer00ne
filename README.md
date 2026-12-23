@@ -39,7 +39,6 @@ I'm always curious about emerging technologies, eager to learn new things, and e
 
 ---
 
-\<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
