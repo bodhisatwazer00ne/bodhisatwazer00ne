@@ -40,125 +40,116 @@ I'm always curious about emerging technologies, eager to learn new things, and e
 ---
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
-<div align="center">
-
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-      <h3>
-        <a href="https://github.com/bodhisatwazer00ne/Inventory_Guard">
-          Inventory Guard
-        </a>
-      </h3>
+<h3><a href="https://github.com/bodhisatwazer00ne/Inventory_Guard">Inventory Guard</a></h3>
 
-      <p>
-        A real-time inventory and credit management platform for retail businesses, featuring digital billing, stock tracking, customer credit ledgers, and synchronized data across devices.
-      </p>
+A real-time inventory and credit management platform for retail businesses, featuring digital billing, stock tracking, and customer credit ledgers.
 
-      <p>
-        <code>React 18</code> • <code>Vite</code> • <code>Tailwind CSS</code> • <code>Firebase Firestore</code> • <code>Firebase Auth</code> • <code>ABAC</code> • <code>Motion</code>
-      </p>
+**Tech Stack**
 
-    </td>
-    <td width="50%" valign="top">
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-      <h3>
-        <a href="https://github.com/bodhisatwazer00ne/WAA-100">
-          WAA-100
-        </a>
-      </h3>
+<a href="https://github.com/bodhisatwazer00ne/Inventory_Guard">View Project →</a>
 
-      <p>
-        A full-stack academic attendance management system with role-based dashboards for HODs, teachers, and students. Features attendance tracking, academic analytics, automated reports, scheduled tasks, and email notifications.
-      </p>
+</td>
+<td width="50%" valign="top">
 
-      <p>
-        <code>React</code> • <code>TypeScript</code> • <code>Node.js</code> • <code>Express</code> • <code>PostgreSQL</code> • <code>Prisma</code> • <code>JWT</code> • <code>Recharts</code> • <code>PDFKit</code> • <code>Mailgun</code>
-      </p>
+<h3><a href="https://github.com/bodhisatwazer00ne/WAA-100">WAA-100</a></h3>
 
-    </td>
-  </tr>
+A full-stack academic attendance management system with role-based dashboards, academic analytics, automated reports, and email notifications.
 
-  <tr>
-    <td width="50%" valign="top">
+**Tech Stack**
 
-      <h3>
-        <a href="https://github.com/bodhisatwazer00ne/ourstudio">
-          OurStudio
-        </a>
-      </h3>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-      <p>
-        A collaborative, version-controlled cloud Digital Audio Workstation (DAW) for music producers, vocalists, and audio engineers. Combines multi-track audio production with Git-like project versioning and collaborative workflows.
-      </p>
+<a href="https://github.com/bodhisatwazer00ne/WAA-100">View Project →</a>
 
-      <p>
-        <code>React 19</code> • <code>TypeScript</code> • <code>Tailwind CSS 4</code> • <code>Web Audio API</code> • <code>Firebase Firestore</code> • <code>Vite</code> • <code>lamejs</code>
-      </p>
+</td>
+</tr>
 
-    </td>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-      <h3>
-        <a href="https://github.com/bodhisatwazer00ne/playa">
-         Playa
-        </a>
-      </h3>
+<h3><a href="https://github.com/bodhisatwazer00ne/ourstudio">OurStudio</a></h3>
 
-      <p>
-        A cloud-native music and video streaming application that transforms Google Drive into a personal media library, with cloud-synced collections, personalized media organization, and seamless playback.
-      </p>
+A collaborative, version-controlled cloud Digital Audio Workstation (DAW) combining multi-track audio production with Git-like project versioning.
 
-      <p>
-        <code>React 19</code> • <code>TypeScript</code> • <code>Tailwind CSS 4</code> • <code>Node.js</code> • <code>Express</code> • <code>Google Drive API</code> • <code>Firebase</code> • <code>Motion</code>
-      </p>
+**Tech Stack**
 
-    </td>
-  </tr>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-8A2BE2?style=flat-square)
 
-  <tr>
-    <td width="50%" valign="top">
+<a href="https://github.com/bodhisatwazer00ne/ourstudio">View Project →</a>
 
-      <h3>
-        <a href="https://github.com/bodhisatwazer00ne/techtitans">
-          Life RPG
-        </a>
-      </h3>
+</td>
+<td width="50%" valign="top">
 
-      <p>
-        A gamified productivity and personal development platform that transforms everyday tasks into RPG progression through character growth, achievements, streaks, inventory, and stat-based battles.
-      </p>
+<h3><a href="https://github.com/bodhisatwazer00ne/playa">Playa</a></h3>
 
-      <p>
-        <code>React</code> • <code>TypeScript</code> • <code>Vite</code> • <code>Tailwind CSS</code> • <code>Node.js</code> • <code>Express</code> • <code>Firebase Auth</code> • <code>Firestore</code> • <code>Render</code>
-      </p>
+A cloud-native music and video streaming application that transforms Google Drive into a personal media library with cloud-synced collections.
 
-    </td>
-    <td width="50%" valign="top">
+**Tech Stack**
 
-      <h3>
-        <a href="https://github.com/bodhisatwazer00ne/PAL-Progressive-Assisted-Learning-Assistant-">
-          PAL – Progressive Assisted Learning
-        </a>
-      </h3>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white)
 
-      <p>
-        An AI-powered adaptive learning platform that personalizes education through dynamically generated questions, concept mastery tracking, mistake analysis, performance analytics, and personalized study plans.
-      </p>
+<a href="https://github.com/bodhisatwazer00ne/playa">View Project →</a>
 
-      <p>
-        <code>React 18</code> • <code>TypeScript</code> • <code>Node.js</code> • <code>Express</code> • <code>PostgreSQL</code> • <code>Prisma</code> • <code>Gemini API</code> • <code>Tailwind CSS</code> • <code>Recharts</code>
-      </p>
+</td>
+</tr>
 
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/bodhisatwazer00ne/techtitans">Life RPG</a></h3>
+
+A gamified productivity platform that transforms everyday tasks into RPG progression through character growth, achievements, streaks, and battles.
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+<a href="https://github.com/bodhisatwazer00ne/techtitans">View Project →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/bodhisatwazer00ne/PAL-Progressive-Assisted-Learning-Assistant-">PAL – Progressive Assisted Learning</a></h3>
+
+An AI-powered adaptive learning platform featuring personalized questions, concept mastery tracking, mistake analysis, and intelligent study plans.
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+<a href="https://github.com/bodhisatwazer00ne/PAL-Progressive-Assisted-Learning-Assistant-">View Project →</a>
+
+</td>
+</tr>
 </table>
-
-</div>
 
 ---
 
