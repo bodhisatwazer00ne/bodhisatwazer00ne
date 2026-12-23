@@ -140,10 +140,10 @@ An AI-powered adaptive learning platform featuring personalized questions, conce
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![React]
+![TypeScript]
+![PostgreSQL]
+![Gemini])
 
 
 </td>
@@ -160,8 +160,8 @@ I'm always open to connecting with fellow developers, exchanging ideas, collabor
 
 <div align="center">
 
-<a href="mailto:bodhisatwa.zer00ne@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<a href="mailto:bodhisatwa.zer00ne@gmail.com?subject=GitHub%20Profile%20Inquiry">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
 </a>
 
 <a href="https://www.linkedin.com/in/bodhisatwa-waghmare/">
@@ -180,6 +180,6 @@ I'm always open to connecting with fellow developers, exchanging ideas, collabor
 
 **Thanks for visiting my profile!**
 
-*Building ideas, one commit at a time.*
+*Bringing Imagination to Life,Bit by Bit*
 
 </div>
