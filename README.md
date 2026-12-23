@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=HELLO!+I+am+Bodhisatwa+Waghmare!;Software+Developer;Full+Stack+Developer+%7C+UI%2FUX+Designer" alt="Animated Introduction" />
 
-### Passionate about building things that make everyday life easier.
+### Your Friendly Neighbourhood Software Engineer
 
 </div>
 
