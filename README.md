@@ -117,29 +117,8 @@ A project gamifying productivity by turning everyday tasks into RPG-style progre
 
 </div>
 
----
 
-<!-- ==================== GITHUB STATISTICS ==================== -->
 
-## GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/bodhisatwazer00ne">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=bodhisatwazer00ne&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-</a>
-
-<a href="https://github.com/bodhisatwazer00ne">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bodhisatwazer00ne&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</a>
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=bodhisatwazer00ne&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
 
 <!-- ==================== CONNECT ==================== -->
 
