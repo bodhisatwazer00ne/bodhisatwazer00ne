@@ -59,7 +59,7 @@ A real-time inventory and credit management platform for retail businesses, feat
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<a href="https://github.com/bodhisatwazer00ne/Inventory_Guard">View Project →</a>
+
 
 </td>
 <td width="50%" valign="top">
@@ -75,7 +75,7 @@ A full-stack academic attendance management system with role-based dashboards, a
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-<a href="https://github.com/bodhisatwazer00ne/WAA-100">View Project →</a>
+
 
 </td>
 </tr>
@@ -94,7 +94,7 @@ A collaborative, version-controlled cloud Digital Audio Workstation (DAW) combin
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Web Audio API](https://img.shields.io/badge/Web_Audio_API-8A2BE2?style=flat-square)
 
-<a href="https://github.com/bodhisatwazer00ne/ourstudio">View Project →</a>
+
 
 </td>
 <td width="50%" valign="top">
@@ -110,7 +110,7 @@ A cloud-native music and video streaming application that transforms Google Driv
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Google Drive](https://img.shields.io/badge/Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white)
 
-<a href="https://github.com/bodhisatwazer00ne/playa">View Project →</a>
+
 
 </td>
 </tr>
@@ -129,7 +129,7 @@ A gamified productivity platform that transforms everyday tasks into RPG progres
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-<a href="https://github.com/bodhisatwazer00ne/techtitans">View Project →</a>
+
 
 </td>
 <td width="50%" valign="top">
@@ -145,7 +145,6 @@ An AI-powered adaptive learning platform featuring personalized questions, conce
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-<a href="https://github.com/bodhisatwazer00ne/PAL-Progressive-Assisted-Learning-Assistant-">View Project →</a>
 
 </td>
 </tr>
