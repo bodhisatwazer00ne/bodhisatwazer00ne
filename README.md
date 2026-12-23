@@ -55,7 +55,8 @@ A real-time inventory and credit management platform for retail businesses, feat
 
 `React 18` • `Vite` • `Tailwind CSS` • `Firebase Firestore` • `Firebase Auth` • `ABAC` • `Motion`
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 \<h3>\<a href="[https://github.com/bodhisatwazer00ne/WAA-100](https://github.com/bodhisatwazer00ne/WAA-100)">WAA-100\</a>\</h3>
 
@@ -65,8 +66,7 @@ A full-stack academic attendance management system with role-based dashboards fo
 
 \</td> \</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+\<tr> \<td width="50%" valign="top">
 
 \<h3>\<a href="[https://github.com/bodhisatwazer00ne/ourstudio](https://github.com/bodhisatwazer00ne/ourstudio)">OurStudio\</a>\</h3>
 
@@ -107,7 +107,6 @@ An AI-powered adaptive learning platform that personalizes education through dyn
 \</table>
 
 \</div>
-
 
 
 <!-- ==================== CONNECT ==================== -->
